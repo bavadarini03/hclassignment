@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Expense Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Personal Expense Calculator</h1>
+
+        <label>Monthly Income:</label>
+        <input type="number" id="income" placeholder="Enter your income">
+
+        <h3>Add Expense</h3>
+
+        <label>Expense Name:</label>
+        <input type="text" id="expenseName" placeholder="Eg: Food">
+
+        <label>Amount:</label>
+        <input type="number" id="expenseAmount" placeholder="Enter amount">
+
+        <label>Category:</label>
+        <select id="category">
+            <option value="Food">Food</option>
+            <option value="Travel">Travel</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Education">Education</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <button onclick="addExpense()">Add Expense</button>
+
+        <h2>Expense Summary</h2>
+
+        <div id="expenseList"></div>
+
+        <div class="summary">
+            <p>Total Expenses: ₹<span id="totalExpense">0</span></p>
+            <p>Savings: ₹<span id="savings">0</span></p>
+        </div>
+
+        <button onclick="showReport()">Show Report</button>
+
+        <p id="report"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
